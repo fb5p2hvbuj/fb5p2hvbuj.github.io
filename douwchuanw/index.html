@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆w传w媒wwww_自媒体内容传播平台_创作者投稿与传播分析</title>
+<meta name="description" content="豆w传w媒wwww是面向创作者的品牌内容传播平台，提供投稿入口、内容筛选、传播数据解读与社区互动，助力优质内容被更多人看见。">
+<meta name="keywords" content="豆w传w媒wwww,自媒体传播,内容投稿平台,创作者社区,传播分析">
+<meta name="author" content="豆w传w媒wwww">
+<meta name="theme-color" content="#1f4d3a">
+<meta property="og:title" content="豆w传w媒wwww_自媒体内容传播平台_创作者投稿与传播分析">
+<meta property="og:description" content="豆w传w媒wwww是面向创作者的品牌内容传播平台，提供投稿入口、内容筛选、传播数据解读与社区互动。">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=70">
+<style>
+:root{
+  --brand:#1f4d3a;
+  --brand-2:#2f7d5c;
+  --brand-soft:#e6f0ea;
+  --accent:#c96a2b;
+  --ink:#16211c;
+  --ink-2:#3d4c44;
+  --line:#d8e2dc;
+  --bg:#f4f8f5;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,33,28,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,245,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.02rem,1.6vw,1.28rem);font-weight:800;color:var(--brand);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;margin-right:auto;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:1.75rem;height:1.75rem;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.42rem .68rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.searchbox{display:flex;align-items:center;gap:.4rem}
+.searchbox input{
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;font-size:.9rem;
+  width:9.5rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.searchbox input:focus{border-color:var(--brand-2);outline:none}
+.searchbox button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:.42rem .7rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.searchbox button:hover{background:var(--brand-2)}
+/* hero */
+.hero{
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(47,125,92,.20),transparent 65%),
+    radial-gradient(700px 320px at 5% 0%,rgba(201,106,43,.14),transparent 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:800;color:var(--ink)}
+h1 .hl{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.1rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.62rem 1.1rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:var(--shadow)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{color:var(--brand);border-color:var(--brand-2)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.83rem;color:var(--ink-2);padding:.6rem .85rem;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:clamp(1.6rem,3vw,2.4rem)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:60ch;margin-bottom:clamp(1.2rem,2.5vw,2rem)}
+.section-head p{color:var(--ink-2)}
+.alt{background:#eef4f0;border-block:1px solid var(--line)}
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{color:var(--brand)}
+.card .meta{font-size:.8rem;color:var(--ink-2);letter-spacing:.02em}
+.tagline{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.16rem .55rem;border-radius:999px;margin-bottom:.55rem;
+}
+/* filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .85rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:.95rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.03rem;margin-bottom:.35rem}
+.article-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.75rem}
+.article-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.like-btn,.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .62rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .16s ease;
+}
+.like-btn:hover,.save-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:#fdeaea;border-color:#e08080;color:#b13a3a}
+.save-btn.is-saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff}
+.no-result.show{display:block}
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:560px}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand);color:#fff;font-weight:700;font-size:.88rem}
+tbody tr:nth-child(even){background:#f7fbf8}
+tbody tr:hover{background:var(--brand-soft)}
+td:first-child{font-weight:700;color:var(--brand)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{flex:0 0 auto;color:var(--brand-2);transition:transform .2s ease}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+/* timeline */
+.timeline{display:grid;gap:.9rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:.9rem 1.1rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.tl-item .year{font-weight:800;color:var(--accent);font-size:.92rem;letter-spacing:.04em}
+/* author / team */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto .6rem;border:3px solid var(--brand-soft)}
+.person b{display:block;color:var(--brand)}
+.person span{font-size:.82rem;color:var(--ink-2)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,33,28,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 20px 50px rgba(22,33,28,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-bottom:.5rem}
+.modal label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin:.7rem 0 .25rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-family:inherit;
+  font-size:.92rem;color:var(--ink);background:#fdfefd;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--brand-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  z-index:120;transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+.site-footer{background:#153026;color:#cfe0d6;padding:clamp(2rem,4vw,3rem) 0 1rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#cfe0d6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fb8aa;
+}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:90;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.5rem}
+  .grid-3,.article-list{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .searchbox{width:100%;order:3}
+  .searchbox input{flex:1;width:auto}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr}
+  .people{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆w传w媒wwww 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      豆w传w媒wwww
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="is-active">平台简介</a>
+      <a href="#content">内容精选</a>
+      <a href="#data">传播数据</a>
+      <a href="#faq">常见问题</a>
+      <a href="#team">创作者</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="siteSearch" placeholder="搜索内容关键词" aria-label="搜索内容关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Hero -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌内容传播 · 创作者协作</span>
+        <h1 id="heroTitle">豆w传w媒wwww，让<span class="hl">优质内容</span>被更多人真正看见</h1>
+        <p class="hero-lead">豆w传w媒wwww 是一个以内容传播为核心的创作者平台。从选题打磨、投稿审核到分发复盘，我们为每一位写作者提供清晰可复用的传播路径，让表达有回响，让经验可积累。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#content">浏览内容精选</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">立即投稿</button>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><b>12,800+</b><span>累计投稿篇目</span></div>
+          <div class="stat"><b>46</b><span>垂直内容频道</span></div>
+          <div class="stat"><b>980万</b><span>月度内容触达</span></div>
+          <div class="stat"><b>72小时</b><span>平均审核周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=70"
+             alt="豆w传w媒wwww 创作者团队在会议室讨论内容传播方案" width="1200" height="900" fetchpriority="high">
+        <figcaption>豆w传w媒wwww 内容小组的日常选题会：数据与手感并重，是长期坚持的工作方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. 平台简介 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">豆w传w媒wwww 解决什么问题</h2>
+        <p>很多创作者并不缺表达欲，缺的是一条稳定的传播通道。豆w传w媒wwww 把内容生产、审核、分发与复盘整合进同一套流程，让创作从一次性尝试变成可迭代的能力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">选题</span>
+          <h3>从模糊想法到可写选题</h3>
+          <p>平台将近期高频问题整理为选题池，标注关注度与竞争度，帮助创作者判断哪些角度值得深耕，避免在拥挤赛道重复消耗。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">审核</span>
+          <h3>透明的内容审核标准</h3>
+          <p>投稿后 72 小时内给出明确结论，并附修改建议。审核意见聚焦事实依据、结构逻辑与表达清晰度，而非主观好恶。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">分发</span>
+          <h3>多场景的内容分发</h3>
+          <p>优质内容会进入站内推荐、专题合集与精选长文三条通道，作者可在后台看到每一通道带来的阅读与互动差异。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">复盘</span>
+          <h3>看得懂的传播数据</h3>
+          <p>数据面板把阅读完成率、互动率、收藏转化与读者来源放在同一视图，帮助作者识别哪一段落真正留住了人。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">协作</span>
+          <h3>创作者之间的互评机制</h3>
+          <p>投稿前可发起同行互评，最多邀请三位创作者匿名反馈。互评意见不进入审核结论，只作为作者自用的修改参考。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">沉淀</span>
+          <h3>长期内容资产库</h3>
+          <p>已发表内容自动归档为个人内容资产，支持按主题、时间与数据表现筛选，便于作者在后续创作中复用观点与案例。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 内容精选（筛选 + 点赞 + 收藏） -->
+  <section class="alt" id="content" aria-labelledby="contentTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contentTitle">豆w传w媒wwww 内容精选与标签筛选</h2>
+        <p>下面这些内容来自平台不同频道，覆盖写作方法、传播观察与创作者访谈。点击标签可切换筛选，阅读后可点赞或收藏，状态会在本页即时反馈。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="内容标签筛选">
+        <button class="chip is-active" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="方法">写作方法</button>
+        <button class="chip" type="button" data-tag="观察">传播观察</button>
+        <button class="chip" type="button" data-tag="访谈">创作者访谈</button>
+        <button class="chip" type="button" data-tag="数据">数据复盘</button>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="方法">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="创作者在笔记本上梳理文章结构与写作方法" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>好文章的开头，先给读者一个留下来的理由</h3>
+            <p>开篇三十字决定读者是否继续。本文拆解五类高效开头写法，并附上同一主题的改写对照，帮助创作者快速建立节奏感。</p>
+            <div class="article-foot">
+              <span>陈墨 · 2026-11-28</span>
+              <button class="like-btn" type="button" data-count="126">赞 126</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="观察">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="办公桌上打开的内容传播分析笔记本与咖啡杯" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>传播不是曝光竞赛，而是信任的缓慢累积</h3>
+            <p>把阅读量当作唯一指标，容易带来短期冲高与长期流失。豆w传w媒wwww 的观察显示，稳定更新的创作者更容易沉淀忠实读者。</p>
+            <div class="article-foot">
+              <span>林知远 · 2026-11-21</span>
+              <button class="like-btn" type="button" data-count="98">赞 98</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="访谈">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="创作者访谈现场，受访者正在讲述内容创作经历" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>访谈｜坚持写了三年，我把更新变成了日常</h3>
+            <p>从每周断更到稳定输出，这位作者拆解了自己的选题记录本与时间安排，也谈到低谷期如何依靠数据之外的反馈撑过去。</p>
+            <div class="article-foot">
+              <span>苏禾 · 2026-11-15</span>
+              <button class="like-btn" type="button" data-count="174">赞 174</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="数据">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="屏幕上展示内容传播数据图表与阅读完成率分析" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>数据复盘｜完成率比阅读量更能说明问题</h3>
+            <p>对比一百篇站内长文后可以发现，阅读完成率与收藏率的相关性明显高于阅读量与收藏率。内容长度并非越短越好，结构才是关键。</p>
+            <div class="article-foot">
+              <span>周亦然 · 2026-11-09</span>
+              <button class="like-btn" type="button" data-count="142">赞 142</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="方法">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="内容创作者整理图片素材与标题备选方案" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>标题训练：把信息量写进二十个字里</h3>
+            <p>标题不是夸张的钩子，而是内容的准确摘要。文中提供三组练习，用同一条素材反复改写，直到标题能自证内容价值。</p>
+            <div class="article-foot">
+              <span>陈墨 · 2026-11-02</span>
+              <button class="like-btn" type="button" data-count="87">赞 87</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tag="观察">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=800&q=70" alt="读者在手机与电脑上浏览内容传播平台的文章" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <h3>多端阅读习惯变化，对写作节奏提出新要求</h3>
+            <p>手机端阅读更碎、电脑端阅读更深。豆w传w媒wwww 建议在关键段落设置可独立成立的小节，让不同终端都能顺畅进入。</p>
+            <div class="article-foot">
+              <span>林知远 · 2026-10-27</span>
+              <button class="like-btn" type="button" data-count="65">赞 65</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配当前关键词的内容，请尝试其他词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 4. 传播数据 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="dataTitle">豆w传w媒wwww 传播数据观察</h2>
+        <p>以下数据来自平台 2026 年内容抽样统计，用于说明不同内容类型的传播特征。数据本身没有好坏，关键在于作者能否据此调整自己的写作策略。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="section-head" style="text-align:left;padding:1rem 1rem 0;font-weight:700;color:var(--brand)">不同内容类型的传播表现对比（2026 年抽样）</caption>
+          <thead>
+            <tr>
+              <th scope="col">内容类型</th>
+              <th scope="col">平均阅读完成率</th>
+              <th scope="col">收藏转化率</th>
+              <th scope="col">适合的发布节奏</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>写作方法</td><td>62%</td><td>8.4%</td><td>每周一次</td></tr>
+            <tr><td>传播观察</td><td>54%</td><td>5.1%</td><td>每两周一次</td></tr>
+            <tr><td>创作者访谈</td><td>67%</td><td>7.0%</td><td>每月两次</td></tr>
+            <tr><td>数据复盘</td><td>58%</td><td>9.2%</td><td>每月一次</td></tr>
+            <tr><td>案例拆解</td><td>71%</td><td>10.6%</td><td>每两周一次</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="timeline" style="margin-top:1.4rem">
+        <div class="tl-item">
+          <span class="year">2024 年</span>
+          <h3>建立投稿与审核流程</h3>
+          <p>豆w传w媒wwww 完成第一批创作者入驻，确立以事实与结构为核心的审核标准，内容渠道从零到四十余个。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2025 年</span>
+          <h3>上线传播数据面板</h3>
+          <p>作者可以查看完成率、互动率与收藏转化，平台首次把内容复盘变成可自助完成的工作。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2026 年</span>
+          <h3>推出同行互评与专题合集</h3>
+          <p>互评机制降低投稿试错成本，专题合集让同主题内容形成更好的阅读串联，优质内容的生命周期明显延长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于豆w传w媒wwww 的常见问题</h2>
+        <p>整理自创作者最常咨询的问题，点击标题展开查看。若仍有疑问，可通过页面底部的联系入口与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿有字数或体裁限制吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台以长文为主，建议单篇 1500 至 4000 字。方法分享、观察评论、访谈与数据复盘均可投稿，暂不接受纯推广内容与未标注来源的转载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">审核未通过时能知道原因吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。审核结论会附带具体意见，常见原因是论据不足、结构松散或表述含糊。作者修改后可在同一投稿记录下再次提交，无需重新排队。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆w传w媒wwww 如何使用我的内容数据？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>数据仅用于作者个人的内容复盘与平台整体的趋势统计，不会用于出售或向第三方提供可识别作者身份的信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新创作者如何更快获得推荐？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先完成个人主页与领域说明，再连续发布两到三篇同一主题的内容，让读者形成稳定预期。结构清晰、信息密度高的文章更容易进入专题合集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">协作投稿与联合署名怎么处理？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>投稿时可勾选联合署名并填写全部作者信息，审核通过后所有署名作者都会出现在文章页与个人内容资产库中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 作者与团队 -->
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="teamTitle">豆w传w媒wwww 的创作者与编辑团队</h2>
+        <p>平台由编辑与作者共同运转。每一位团队成员都长期写作，理解从空白文档到成稿的真实困难，因此反馈更务实。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="豆w传w媒wwww 编辑陈墨的头像" width="300" height="300" loading="lazy">
+          <b>陈墨</b><span>主编 · 写作方法</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="豆w传w媒wwww 编辑林知远的头像" width="300" height="300" loading="lazy">
+          <b>林知远</b><span>内容运营 · 传播观察</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="豆w传w媒wwww 编辑苏禾的头像" width="300" height="300" loading="lazy">
+          <b>苏禾</b><span>访谈编辑 · 创作者访谈</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="豆w传w媒wwww 数据分析师周亦然的头像" width="300" height="300" loading="lazy">
+          <b>周亦然</b><span>数据分析 · 数据复盘</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. 联系与投稿 -->
+  <section class="alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contactTitle">投稿与合作联系</h2>
+        <p>如果你有成熟的内容思路，或者希望就专题合作与我们沟通，可以填写投稿表单。我们更希望看到真实经验与可验证的方法，而不是空泛的口号。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>投稿须知</h3>
+          <p>原创内容优先，引用需标注来源；涉及数据的文章请说明统计口径；配图请确认授权。以下三步是常规投稿流程：</p>
+          <ol>
+            <li>填写选题与完稿时间，提交内容大纲；</li>
+            <li>编辑在 24 小时内反馈可写性意见；</li>
+            <li>提交全文，进入 72 小时审核与修改流程。</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>合作与联络</h3>
+          <p>栏目合作、专题策划与线下分享活动，可通过以下方式联系豆w传w媒wwww 内容团队：</p>
+          <p><strong>邮箱：</strong><a href="mailto:hello@dou-chuan-mei.example">hello@dou-chuan-mei.example</a><br>
+          <strong>工作时间：</strong>周一至周五 10:00–18:00<br>
+          <strong>办公地点：</strong>杭州 · 内容创意园 B 座</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="openSubmit2">填写投稿表单</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>豆w传w媒wwww</h4>
+        <p style="font-size:.9rem;color:#a9c2b4">以内容传播为核心的创作者平台，专注写作方法、传播观察与创作者访谈，帮助优质内容获得更长的生命周期。</p>
+      </div>
+      <div>
+        <h4>频道</h4>
+        <ul>
+          <li><a href="#content">内容精选</a></li>
+          <li><a href="#data">传播数据</a></li>
+          <li><a href="#team">创作者团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <ul>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#about">审核标准</a></li>
+          <li><a href="#data">数据面板说明</a></li>
+          <li><a href="#contact">合作联络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#team">编辑团队</a></li>
+          <li><a href="#faq">隐私与数据</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆w传w媒wwww · 内容传播与创作者社区</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">向豆w传w媒wwww 投稿</h3>
+    <p style="font-size:.9rem;color:var(--ink-2)">填写基本信息即可提交选题，编辑会在 24 小时内给予反馈。</p>
+    <form id="submitForm">
+      <label for="sName">作者署名</label>
+      <input id="sName" name="name" type="text" placeholder="如：陈墨" required>
+      <label for="sTitle">选题标题</label>
+      <input id="sTitle" name="title" type="text" placeholder="二十字以内说明核心信息" required>
+      <label for="sCat">内容类别</label>
+      <select id="sCat" name="cat">
+        <option>写作方法</option>
+        <option>传播观察</option>
+        <option>创作者访谈</option>
+        <option>数据复盘</option>
+      </select>
+      <label for="sDesc">内容简介</label>
+      <textarea id="sDesc" name="desc" rows="4" placeholder="简要说明核心观点、论据来源与预计字数"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    var kw = currentKeyword.trim().toLowerCase();
+    articles.forEach(function(el){
+      var matchTag = (currentTag === 'all') || (el.dataset.tag === currentTag);
+      var text = (el.textContent || '').toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var siteSearch = document.getElementById('siteSearch');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = siteSearch.value;
+    applyFilter();
+    document.getElementById('content').scrollIntoView({behavior:'smooth'});
+    if(siteSearch.value.trim()){
+      toast('已按“' + siteSearch.value.trim() + '”筛选内容');
+    } else {
+      toast('已显示全部内容');
+    }
+  });
+  siteSearch.addEventListener('input', function(){
+    if(siteSearch.value.trim() === ''){
+      currentKeyword = '';
+      applyFilter();
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.textContent = '赞 ' + (liked ? base + 1 : base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) toast('已点赞，感谢你的认可');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，可在内容资产库查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('submitMask');
+  function openModal(){
+    mask.classList.add('show');
+    var first = mask.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    toast('投稿已提交，编辑将在 24 小时内反馈');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆w传w媒wwww",
+  "url": "https://www.dou-chuan-mei.example/",
+  "description": "豆w传w媒wwww 是面向创作者的品牌内容传播平台，提供投稿入口、内容筛选、传播数据解读与社区互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆w传w媒wwww",
+    "logo": "https://www.dou-chuan-mei.example/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "内容投稿与合作",
+      "email": "hello@dou-chuan-mei.example",
+      "availableLanguage": "zh-CN"
+    }
+  }
+}
+</script>
+</body>
+</html>
